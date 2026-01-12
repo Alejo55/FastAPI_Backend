@@ -1,0 +1,4 @@
+fastapi[all]
+python-jose[cryptography]
+passlib[argon2]
+pymongo

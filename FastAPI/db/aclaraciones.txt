@@ -1,0 +1,33 @@
+GENERAL
+MongoDB se ejecuta automáticamente porque el servidor (mongod) está instalado como un servicio 
+del sistema. Esto significa que se inicia en segundo plano al arrancar Windows, usando una 
+configuración y una carpeta de datos ya definidas, sin necesidad de que el usuario lo ejecute 
+manualmente desde la terminal. Herramientas como la extensión de MongoDB en VS Code, FastAPI o 
+mongosh no levantan la base de datos, sino que actúan únicamente como clientes que se conectan 
+a un servidor que ya está corriendo (normalmente en localhost:27017). Por eso la conexión funciona 
+“de una”, aunque no se ejecute ningún comando de MongoDB en la consola.
+
+MODELS
+Aqui representamos cuales son esas entidades de modelo con las que nosotros vamos a trabajar 
+a nivel de clase desde nuestro FastAPI.
+
+SCHEMAS
+Vamos a tener operaciones que sean capaces de ayudarnos a trabajar entre lo que son los modelos 
+y como se estan tratando estos datos en base de datos.
+
+MONGODB ATLAS
+MongoDB en la nube.
+Permitira que otros puedan conectarse a la base de datos, ya no tenerlo local.
+
+Crear una nueva conexion en la extension de MongoDB en VSCode (el host)
+
+Crear conexion en cliente (host y bbdd)
+
+Aunque la DB este remota, el servidor es local y le continuare haciendo las peticiones a el (en ThunderClient)
+
+Si dentro de Network Access, IP Access List, coloco una entrada 0.0.0.0/0, entonces se permitiran
+conexiones de cualquier IP, ya no solo local, esto para favorecer las peticiones de cualquier lado
+luego de desplegar este proyecto en Vercel (server remoto).
+
+VERCEL
+https://cleverzone.medium.com/fastapi-deployment-into-vercel-0fa4e6478014
